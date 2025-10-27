@@ -30,7 +30,6 @@
     "website": "18-950-differential-geometry-fall-2008"
   },
   "course_title": "Differential Geometry",
-  "hide_download": true,
   "course_description": "This course is an introduction to differential geometry. The course itself is mathematically rigorous, but still emphasizes concrete aspects of geometry, centered on the notion of curvature.\n",
   "department_numbers": [
     "18"
@@ -41,7 +40,6 @@
     "content": "a9d7680b-cd71-8b96-fc4f-fa06f1a86fc0",
     "website": "18-950-differential-geometry-fall-2008"
   },
-  "hide_download_original": true,
   "learning_resource_types": [
     "Problem Sets",
     "Lecture Notes"

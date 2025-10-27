@@ -4,8 +4,6 @@ description: Homework assignment.
 file: /courses/18-950-differential-geometry-fall-2008/ba31530fc2c00926631f273f846a44f9_homework8.pdf
 file_size: 113332
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Assignments
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
